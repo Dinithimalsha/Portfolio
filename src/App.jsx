@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import SmoothScroll from './components/layout/SmoothScroll';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -48,6 +49,9 @@ function App() {
                 {/* Footer */}
                 <Footer />
             </SmoothScroll>
+
+            {/* Vercel Web Analytics */}
+            <Analytics />
         </>
     );
 }
